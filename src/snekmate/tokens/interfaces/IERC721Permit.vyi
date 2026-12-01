@@ -21,7 +21,10 @@
         implement the `permit` function via the secp256k1 signature
         parameters `v`, `r`, and `s` and do not support EIP-2098
         signatures (64-byte length, see https://eips.ethereum.org/EIPS/eip-2098).
-        The ERC-165 identifier for this interface is `0x58_9C_5C_E2`.
+        Also, following Uniswap v3's `ERC721Permit` (see https://github.com/Uniswap/v3-periphery/blob/main/contracts/base/ERC721Permit.sol),
+        the `tokenId` nonce is not incremented on transfer, which
+        deviates from EIP-4494. The ERC-165 identifier for this
+        interface is `0x58_9C_5C_E2`.
 
         On how to use interfaces in Vyper, please visit:
         https://vyper.readthedocs.io/en/latest/interfaces.html#interfaces.
@@ -62,6 +65,9 @@ def permit(spender: address, tokenId: uint256, deadline: uint256, v: uint8, r: b
             secp256k1 signature from `owner` over the
             EIP-712-formatted function arguments. Eventually,
             the signature must use `tokenId`'s current nonce.
+            The nonce is incremented only by `permit`, not on
+            transfer, so a signed permit stays valid until its
+            `deadline` or until its nonce is consumed.
     @param spender The 20-byte spender address.
     @param tokenId The 32-byte identifier of the token.
     @param deadline The 32-byte block timestamp up
