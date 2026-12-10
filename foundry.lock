@@ -2,7 +2,7 @@
   "lib/create-util": {
     "branch": {
       "name": "main",
-      "rev": "3ad2fea87cbc68db691a0c142ab67a82fe02b213"
+      "rev": "f1e8fe17d44c797715fc9af9aac1911cbc3ae2d4"
     }
   },
   "lib/erc4626-tests": {
@@ -14,7 +14,7 @@
   "lib/forge-std": {
     "branch": {
       "name": "master",
-      "rev": "15b2df92a05d4d2f76a06653872fefb287e0e01c"
+      "rev": "0f3a88a9538104c733032f353a1b29d91efc727d"
     }
   },
   "lib/halmos-cheatcodes": {
