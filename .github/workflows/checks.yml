@@ -46,7 +46,7 @@ jobs:
           architecture: ${{ matrix.architecture }}
 
       - name: Check formatting with Black
-        uses: psf/black@258e7dbf348bc23cb70b8cdf693481c04634ebcc # v26.10.1
+        uses: psf/black@d90b523343f036139c25bec90a5f3cc13945b33f # v26.12.0
         with:
           options: "--check --verbose"
           src: "./lib/utils"
@@ -93,7 +93,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up Ruby
-        uses: ruby/setup-ruby@145243922b4465b78e04dd66294782c7de45901f # v1.345.0
+        uses: ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7 # v1.348.0
         with:
           ruby-version: ${{ matrix.ruby_version }}
           bundler-cache: true
