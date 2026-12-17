@@ -2,7 +2,7 @@
   "lib/create-util": {
     "branch": {
       "name": "main",
-      "rev": "14bc33169c95efcb20b58a4729d490aea49da28d"
+      "rev": "91f200591fd0ba72efc1a4aabdcd2e725078865f"
     }
   },
   "lib/erc4626-tests": {
@@ -50,7 +50,7 @@
   "lib/solady": {
     "branch": {
       "name": "main",
-      "rev": "ca783f241435e5c4662b0175a1fae58f8cf7e3c5"
+      "rev": "017c8fcfb811e944408787e1b983f545039630da"
     }
   },
   "lib/solidity-bytes-utils": {
