@@ -2,7 +2,7 @@
   "lib/create-util": {
     "branch": {
       "name": "main",
-      "rev": "91f200591fd0ba72efc1a4aabdcd2e725078865f"
+      "rev": "a6fe42bd1e123ed4a0afdf1a92c8f97cee1f166f"
     }
   },
   "lib/erc4626-tests": {
