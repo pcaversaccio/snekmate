@@ -32,7 +32,7 @@
   "lib/openzeppelin-contracts": {
     "branch": {
       "name": "master",
-      "rev": "2b7bc6f0a0e919d94291716647d6df32204ed40e"
+      "rev": "bec5402759fcd28df25a8a88e61587e0b0da25e1"
     }
   },
   "lib/prb-test": {
